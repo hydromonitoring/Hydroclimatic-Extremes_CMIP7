@@ -342,6 +342,16 @@ header.nav{
   color:var(--ink-3);font-size:13px;text-align:center;padding:16px;
 }
 .qr-card p{font-size:13.5px;color:var(--ink-3);margin:0;max-width:none}
+.qr-tap{display:block;width:100%;max-width:260px;margin:16px auto 0;text-align:center;min-height:48px}
+@media (max-width:860px){
+  .qr-card{max-width:360px;width:100%;margin:0 auto}
+  .reg-box{gap:28px}
+}
+@media (max-width:480px){
+  .qr-card{padding:20px 16px}
+  .qr-card img{max-width:180px}
+  .qr-tap{max-width:none;font-size:17px;padding:16px 20px}
+}
 .seats{font-size:14px;color:#EFAF74;font-weight:600;margin-top:18px}
 .qr-link{
   display:inline-block;margin-top:10px;font-size:14px;font-weight:700;
@@ -668,6 +678,7 @@ footer a{color:#9FC4E6}
       <div class="qr-card">
         <img src="qr-register.png" alt="QR code linking to the workshop registration form" width="810" height="810">
         <p>Scan to open the registration form</p>
+        <a class="btn btn-primary qr-tap" href="https://docs.google.com/forms/d/1FqxKbEueE8NBiT1ar1IYgbTigKfDz7Y35o0Agwa8vms/viewform" target="_blank" rel="noopener">Tap to register</a>
       </div>
     </div>
   </div>
