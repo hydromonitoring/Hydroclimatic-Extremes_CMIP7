@@ -389,6 +389,7 @@ header.nav{
 .bus-qr{margin:0;text-align:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
 .bus-qr img{width:100%;height:auto;display:block}
 .bus-qr figcaption{font-size:13px;color:var(--ink-3);margin-top:10px;line-height:1.4}
+.bus-link{display:block;width:100%;margin-top:12px;padding:13px 16px;font-size:15px;text-align:center;min-height:48px}
 @media (max-width:760px){.bus-grid{grid-template-columns:1fr;gap:24px}.bus-qr{max-width:230px;margin:0 auto}}
 
 /* ---------- faq ---------- */
@@ -731,7 +732,7 @@ footer a{color:#9FC4E6}
       <button class="tab" role="tab" id="rtab-1" aria-controls="route-1" aria-selected="true"><b>By air</b>Jodhpur Airport (JDH)</button>
       <button class="tab" role="tab" id="rtab-2" aria-controls="route-2" aria-selected="false"><b>By rail</b>Jodhpur Junction</button>
       <button class="tab" role="tab" id="rtab-3" aria-controls="route-3" aria-selected="false"><b>By road</b>Bus and highway</button>
-      <button class="tab" role="tab" id="rtab-4" aria-controls="route-4" aria-selected="false"><b>Institute bus</b>Campus shuttle B1 &amp; B2</button>
+      <button class="tab" role="tab" id="rtab-4" aria-controls="route-4" aria-selected="false"><b>Institute bus</b>Campus shuttle B1, B2 &amp; B3</button>
       <button class="tab" role="tab" id="rtab-5" aria-controls="route-5" aria-selected="false"><b>On arrival</b>At the main gate</button>
     </div>
 
@@ -769,17 +770,18 @@ footer a{color:#9FC4E6}
       <div class="bus-grid">
         <div>
           <h3>The institute bus service</h3>
-          <p>IIT Jodhpur runs two institute buses, B1 and B2, between the campus and points in the city. Between them they cover Paota Circle, MBM College, the railway station, GPRA, Mandore, Riktiya Bheruji Circle, Jaljog Circle and AIIMS Jodhpur.</p>
+          <p>IIT Jodhpur runs three institute buses, B1, B2 and B3, between the campus and points in the city. Between them they cover stops including Paota Circle, MBM College, the railway station, GPRA, Mandore, Riktiya Bheruji Circle, Jaljog Circle and AIIMS Jodhpur.</p>
           <ul>
             <li>The regular timetable runs Monday to Saturday. Sundays and institute holidays follow a separate, reduced schedule.</li>
             <li><strong>Plan around this:</strong> 30 January 2027 is a Saturday and 31 January a Sunday, so check the reduced Sunday schedule before relying on the institute bus for departure.</li>
-            <li>Scan the code for the timetable. Timings are revised from time to time, so check again shortly before you travel, and confirm with the organising office if the code does not resolve.</li>
+            <li>Scan the code or open the <a href="https://iitj-campus-app.pages.dev/#bus" target="_blank" rel="noopener">live bus schedule</a> for the timetable. Timings are revised from time to time, so check again shortly before you travel, and confirm with the organising office if the code does not resolve.</li>
             <li>If you need the bus, write to the organising office in advance and they can tell you what is actually running on your dates.</li>
           </ul>
         </div>
         <figure class="bus-qr">
           <img src="qr-bus.png" alt="QR code linking to the IIT Jodhpur bus timetable" width="899" height="899">
           <figcaption>Scan for the IIT Jodhpur bus timetable</figcaption>
+          <a class="btn btn-dark bus-link" href="https://iitj-campus-app.pages.dev/#bus" target="_blank" rel="noopener">Tap for bus timetable</a>
         </figure>
       </div>
     </div>
